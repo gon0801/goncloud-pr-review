@@ -44,7 +44,7 @@ echo "check: python=$PY ($("$PY" --version 2>&1))"
 
 if [ "$NO_PRECOMMIT" -eq 0 ]; then
   if ! command -v pre-commit >/dev/null 2>&1; then
-    echo "check: pre-commit no instalado (candados quality-kit); instalalo con: pip install pre-commit" >&2
+    echo "check: pre-commit no instalado; instalalo con: pip install pre-commit" >&2
     exit 2
   fi
   echo "check: pre-commit run --all-files"
